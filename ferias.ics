@@ -6,25 +6,26 @@ METHOD:PUBLISH
 X-WR-CALNAME:Ferias y mercados
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
-DTSTART:20261031T080000Z
-DTEND:20261101T200000Z
-DTSTAMP:20261211T095639Z
-UID:1gjevu2aoltip324854g0cj4tb@google.com
+DTSTART:20261212T160000Z
+DTEND:20261212T190000Z
+DTSTAMP:20261211T202240Z
+UID:0k81fo1c4hfvrcrvfggl0itlef@google.com
 CLASS:PUBLIC
-CREATED:20261022T203633Z
-DESCRIPTION:El segundo de los grandes eventos feriales que se celebran en l
- a localidad de Inca como antesala de la gran feria del Dijous Bo.
-LAST-MODIFIED:20261022T203829Z
-LOCATION:Inca\, 07300 Inca\, Illes Balears\, España
+CREATED:20261210T235633Z
+DESCRIPTION:Mercadet de Nadal de Esporles\, el sábado por la tarde. Chigüi 
+ se escapa al pueblo con juguetes\, figuras y accesorios con mucho carácter 
+ para tachar regalos de la lista de Navidad. ¡Pasad a saludar!
+LAST-MODIFIED:20261211T000534Z
+LOCATION:Esporles\, 07190 Esporles\, Illes Balears\, España
 SEQUENCE:0
 STATUS:CONFIRMED
-SUMMARY:Segona fira de Inca
+SUMMARY:Mercadet de Nadal de Esporles
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 DTSTART:20261212T090000Z
 DTEND:20261212T190000Z
-DTSTAMP:20261211T095639Z
+DTSTAMP:20261211T202240Z
 UID:2mlhq9taonf5ssolmq0f9cgcao@google.com
 CLASS:PUBLIC
 CREATED:20261210T082607Z
@@ -39,9 +40,41 @@ SUMMARY:Mercadet Friki de Blanquerna
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+DTSTART:20261031T080000Z
+DTEND:20261101T200000Z
+DTSTAMP:20261211T202240Z
+UID:1gjevu2aoltip324854g0cj4tb@google.com
+CLASS:PUBLIC
+CREATED:20261022T203633Z
+DESCRIPTION:El segundo de los grandes eventos feriales que se celebran en l
+ a localidad de Inca como antesala de la gran feria del Dijous Bo.
+LAST-MODIFIED:20261022T203829Z
+LOCATION:Inca\, 07300 Inca\, Illes Balears\, España
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Segona fira de Inca
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20261211T202240Z
+UID:3p5hf51i30la0oli1gsta193e8@google.com
+CLASS:PUBLIC
+CREATED:20261008T153940Z
+DESCRIPTION:Inca Yokai Fest regresa con su segunda edición y este año abrim
+ os un portal directo a los mundos mágicos. ¡Nos vemos ahí! ¡Y con cosplay!
+LAST-MODIFIED:20261008T154112Z
+LOCATION:Inca\, 07300 Inca\, Illes Balears\, España
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Inca Yokai Fest
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 DTSTART:20261211T160000Z
 DTEND:20261211T190000Z
-DTSTAMP:20261211T095639Z
+DTSTAMP:20261211T202240Z
 UID:40vmpvgmi97vqpftvo4l02d87a@google.com
 CLASS:PUBLIC
 CREATED:20261210T235540Z
@@ -57,42 +90,9 @@ SUMMARY:Mercadet de Nadal de Esporles
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
-DTSTART:20261212T160000Z
-DTEND:20261212T190000Z
-DTSTAMP:20261211T095639Z
-UID:0k81fo1c4hfvrcrvfggl0itlef@google.com
-CLASS:PUBLIC
-CREATED:20261210T235633Z
-DESCRIPTION:Mercadet de Nadal de Esporles\, el sábado por la tarde. Chigüi 
- se escapa al pueblo con juguetes\, figuras y accesorios con mucho carácter 
- para tachar regalos de la lista de Navidad. ¡Pasad a saludar!
-LAST-MODIFIED:20261211T000534Z
-LOCATION:Esporles\, 07190 Esporles\, Illes Balears\, España
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Mercadet de Nadal de Esporles
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261026
-DTSTAMP:20261211T095639Z
-UID:3p5hf51i30la0oli1gsta193e8@google.com
-CLASS:PUBLIC
-CREATED:20261008T153940Z
-DESCRIPTION:Inca Yokai Fest regresa con su segunda edición y este año abrim
- os un portal directo a los mundos mágicos. ¡Nos vemos ahí! ¡Y con cosplay!
-LAST-MODIFIED:20261008T154112Z
-LOCATION:Inca\, 07300 Inca\, Illes Balears\, España
-SEQUENCE:0
-STATUS:CONFIRMED
-SUMMARY:Inca Yokai Fest
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 DTSTART:20261018T070000Z
 DTEND:20261019T200000Z
-DTSTAMP:20261211T095639Z
+DTSTAMP:20261211T202240Z
 UID:0nu6aaedjlbdpdmrli4mc8kn2o@google.com
 CLASS:PUBLIC
 CREATED:20261008T155641Z
